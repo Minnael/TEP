@@ -7,7 +7,7 @@ DIRETORIO_SRC = DIRETORIO_RAIZ / "SRC"
 
 ETAPAS = {
     "1": ("etapa1_conversor.py", "Conversão de .RData para .parquet"),
-    "2": ("etapa2_obterMetricas.py", "Cálculo dos limites normais (3.5σ)"),
+    "2": ("etapa2_obterMetricas.py", "Cálculo dos limites normais (4.5σ)"),
     "3": ("etapa3_discretizar.py", "Discretização de treino (First-K Events)"),
     "4": ("etapa4_minerador.py", "Mineração de padrões sequenciais (PrefixSpan)"),
     "5": ("etapa5_detector.py", "Detecção online e Detection Delay"),

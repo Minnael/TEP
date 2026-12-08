@@ -10,7 +10,7 @@ O fluxo metodológico do projeto é composto por 6 etapas sequenciais, mapeadas 
 
 ```mermaid
 flowchart TD
-    D1["01_TEP_FaultFree_Training<br/>(Operação Normal)"] --> E2["etapa2_obterMetricas.py<br/>(Régua Estatística dos 3.5σ)"]
+    D1["01_TEP_FaultFree_Training<br/>(Operação Normal)"] --> E2["etapa2_obterMetricas.py<br/>(Régua Estatística dos 4.5σ)"]
     D2["02_TEP_Faulty_Training<br/>(Treino com Falhas)"] --> E3["etapa3_discretizar.py<br/>(Janela de 60 amostras, K=8 eventos)"]
     E2 --> E3
     E3 --> J1["JSON/banco_transacoes_tep.json"]
@@ -93,13 +93,13 @@ py .\etapa1_conversor.py
 ```
 
 ### Passo 2: Régua Estatística
-Calcula média e desvio padrão dos 52 sensores no regime sem falhas ($\mu \pm 3.5\sigma$). É consumido automaticamente pelas etapas seguintes:
+Calcula média e desvio padrão dos 52 sensores no regime sem falhas ($\mu \pm 4.5\sigma$). É consumido automaticamente pelas etapas seguintes:
 ```powershell
 py .\etapa2_obterMetricas.py
 ```
 
 ### Passo 3: Discretização de Treino (First-K Events)
-Filtra a janela pós-falha (amostras 21 a 81), discretiza desvios em eventos (`_ALTO` e `_BAIXO`) e retém apenas os **primeiros 8 eventos únicos** de cada simulação:
+Filtra a janela pós-falha (amostras 21 a 80), discretiza desvios em eventos (`_ALTO` e `_BAIXO`) e retém apenas os **primeiros 8 eventos únicos** de cada simulação:
 ```powershell
 py .\etapa3_discretizar.py
 ```
@@ -133,25 +133,30 @@ Resultados obtidos na avaliação de **500 corridas de simulação independentes
 | Falha | Descrição Física no TEP | Detecções no Teste | Taxa de Acerto (%) | Atraso Médio (*Detection Delay*) | Tempo Médio de Resposta |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | **Falha 4** | Degrau na temperatura da água de resfriamento do reator | 500 / 500 | **100.0%** | **1.0 amostra** | **3 minutos** (Instantânea) |
-| **Falha 6** | Perda na alimentação do reagente A (Degrau) | 500 / 500 | **100.0%** | **1.0 amostra** | **3 minutos** (Instantânea) |
-| **Falha 7** | Perda de pressão no cabeçote de C (Degrau) | 500 / 500 | **100.0%** | **1.0 amostra** | **3 minutos** (Instantânea) |
-| **Falha 14** | Válvula de água de resfriamento do reator emperrada | 500 / 500 | **100.0%** | **2.3 amostras** | **~7 minutos** |
-| **Falha 1** | Degrau na razão de alimentação A/C | 500 / 500 | **100.0%** | **7.5 amostras** | **~22 minutos** |
-| **Falha 5** | Degrau na temperatura da água do condensador | 500 / 500 | **100.0%** | **7.9 amostras** | **~24 minutos** |
-| **Falha 2** | Degrau na composição de B | 500 / 500 | **100.0%** | **13.1 amostras** | **~39 minutos** |
-| **Falha 11** | Variação aleatória na temperatura da água do reator | 500 / 500 | **100.0%** | **14.5 amostras** | **~43 minutos** |
-| **Falha 19** | Variação aleatória desconhecida | 499 / 500 | **99.8%** | **19.3 amostras** | **~58 minutos** |
-| **Falha 17** | Variação desconhecida | 431 / 500 | **86.2%** | **35.0 amostras** | **~105 minutos** |
-| **Falha 20** | Variação desconhecida | 365 / 500 | **73.0%** | **42.0 amostras** | **~126 minutos** |
+| **Falha 7** | Perda de pressão no cabeçote de C (Degrau) | 500 / 500 | **100.0%** | **1.4 amostras** | **~4.2 minutos** (Instantânea) |
+| **Falha 14** | Válvula de água de resfriamento do reator emperrada | 500 / 500 | **100.0%** | **2.9 amostras** | **~8.7 minutos** |
+| **Falha 6** | Perda na alimentação do reagente A (Degrau) | 500 / 500 | **100.0%** | **8.1 amostras** | **~24.3 minutos** |
+| **Falha 1** | Degrau na razão de alimentação A/C | 500 / 500 | **100.0%** | **9.9 amostras** | **~29.7 minutos** |
+| **Falha 12** | Variação aleatória na temperatura da água do condensador | 500 / 500 | **100.0%** | **16.9 amostras** | **~50.7 minutos** |
+| **Falha 5** | Degrau na temperatura da água do condensador | 500 / 500 | **100.0%** | **17.4 amostras** | **~52.2 minutos** |
+| **Falha 11** | Variação aleatória na temperatura da água do reator | 500 / 500 | **100.0%** | **23.9 amostras** | **~71.7 minutos** |
+| **Falha 2** | Degrau na composição de B | 500 / 500 | **100.0%** | **39.4 amostras** | **~118.2 minutos** |
+| **Falha 17** | Variação desconhecida | 391 / 500 | **78.2%** | **37.4 amostras** | **~112.2 minutos** |
+| **Falha 20** | Variação desconhecida | 311 / 500 | **62.2%** | **43.1 amostras** | **~129.3 minutos** |
 
 > *Nota: No benchmark TEP, cada amostra temporal equivale a um intervalo de amostragem de 3 minutos de processo.*
+
+### 🛡️ Avaliação de Falsos Alarmes (Operação Normal - 48 Horas)
+- **Total de Corridas Avaliadas:** 500 corridas (48 horas ininterruptas cada = 24.000 horas de processo monitoradas).
+- **Corridas com Falso Disparo:** 2 corridas.
+- **Taxa de Falsos Alarmes (FAR):** **0.40%** (Quase nula, atendendo com folga às normas industriais de gerenciamento de alarmes ISA 18.2 / EEMUA 191).
 
 ---
 
 ## 🔬 Discussão Técnica e Solução de Desafios
 
 ### 1. Solução da Explosão Combinatória do PrefixSpan
-No início dos experimentos, falhas com dinâmicas severas (como a Falha 5) geravam **mais de 27.000 padrões** devido a transações longas (mais de 40 sensores disparando em cascata). A abordagem implementada no [etapa3_discretizar.py](file:///C:/Users/minna/Music/TCC/SRC/etapa3_discretizar.py) limitou a coleta aos **primeiros 8 eventos de cada simulação** (*First-K Events*). Isso reduziu a base de regras da Falha 5 para **apenas 8 padrões essenciais**, mantendo **100% de detecção no conjunto de teste independente**.
+No início dos experimentos, falhas com dinâmicas severas (como a Falha 5) geravam **mais de 27.000 padrões** devido a transações longas (mais de 40 sensores disparando em cascata). A abordagem implementada no [etapa3_discretizar.py](file:///C:/Users/minna/Music/TCC/PROJETO%20T%C3%89CNICO/SRC/etapa3_discretizar.py) limitou a coleta aos **primeiros 8 eventos de cada simulação** (*First-K Events*). Isso reduziu drasticamente a base de regras da Falha 5 para **63 padrões fechados** (e 254 no total das 11 falhas ativas), mantendo **100% de detecção no conjunto de teste independente**.
 
 ### 2. O Efeito do Jitter de Medição
 O ruído gaussiano adicionado às variáveis do TEP faz com que sensores com dinâmicas semelhantes permutem sua ordem de disparo entre corridas diferentes. Por isso, regras concisas de 2 a 4 eventos provaram ser muito superiores a regras longas: possuem alta resiliência a ruídos e disparam com menor tempo de atraso na sala de controle.

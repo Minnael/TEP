@@ -12,12 +12,15 @@ def encontrar_metricas():
     })
 
     '''
-    ASSUNTO UTILIZADO: REGRA DOS 3 SIGMAS.
-        -Limite Inferior = média(μ) - 3 * desvio(σ)
-        -Limite Superior = média(μ) + 3 * desvio(σ)
+    ASSUNTO UTILIZADO: REGRA DOS 4.5 SIGMAS.
+        -Limite Inferior = média(μ) - 4.5 * desvio(σ)
+        -Limite Superior = média(μ) + 4.5 * desvio(σ)
         -Qualquer valor entre lim_inf e lim_sup é comportamento normal.
     '''
-    tabela_limites['limite_sup'] = tabela_limites['media'] + (4 * tabela_limites['desvio'])
-    tabela_limites['limite_inf'] = tabela_limites['media'] - (4 * tabela_limites['desvio'])
+    tabela_limites['limite_sup'] = tabela_limites['media'] + (4.5 * tabela_limites['desvio'])
+    tabela_limites['limite_inf'] = tabela_limites['media'] - (4.5 * tabela_limites['desvio'])
 
     return tabela_limites
+
+
+print(encontrar_metricas())

@@ -1,85 +1,121 @@
 {
   "1": [
     [
-      461,
+      468,
       [
         "xmeas_20_BAIXO",
         "xmeas_23_BAIXO"
       ]
     ],
     [
-      434,
+      454,
       [
         "xmeas_16_ALTO",
         "xmeas_23_BAIXO"
       ]
     ],
     [
-      422,
+      441,
       [
         "xmeas_20_BAIXO",
         "xmeas_29_BAIXO"
       ]
     ],
     [
-      420,
+      435,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_29_BAIXO"
+      ]
+    ],
+    [
+      435,
       [
         "xmeas_16_ALTO",
         "xmeas_7_ALTO"
       ]
     ],
     [
-      417,
-      [
-        "xmeas_16_ALTO",
-        "xmeas_29_BAIXO"
-      ]
-    ],
-    [
-      374,
+      380,
       [
         "xmeas_20_BAIXO",
         "xmeas_7_ALTO"
       ]
     ],
     [
-      356,
+      373,
       [
         "xmeas_16_ALTO",
         "xmeas_25_ALTO"
       ]
     ],
     [
-      345,
+      357,
       [
         "xmeas_20_BAIXO",
         "xmeas_25_ALTO"
       ]
     ],
     [
-      336,
+      346,
+      [
+        "xmeas_20_BAIXO",
+        "xmeas_1_ALTO"
+      ]
+    ],
+    [
+      340,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_1_ALTO"
+      ]
+    ],
+    [
+      313,
       [
         "xmeas_23_BAIXO",
         "xmeas_29_BAIXO"
       ]
     ],
     [
-      327,
+      310,
       [
-        "xmeas_20_BAIXO",
-        "xmeas_23_BAIXO",
-        "xmeas_29_BAIXO"
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      310,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_31_ALTO"
       ]
     ],
     [
       309,
       [
         "xmeas_20_BAIXO",
-        "xmeas_1_ALTO"
+        "xmeas_23_BAIXO",
+        "xmeas_29_BAIXO"
       ]
     ],
     [
-      302,
+      298,
+      [
+        "xmeas_20_BAIXO",
+        "xmeas_31_ALTO"
+      ]
+    ],
+    [
+      294,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      293,
       [
         "xmeas_16_ALTO",
         "xmeas_23_BAIXO",
@@ -87,57 +123,52 @@
       ]
     ],
     [
-      302,
+      282,
       [
-        "xmeas_16_ALTO",
-        "xmeas_31_ALTO"
-      ]
-    ],
-    [
-      300,
-      [
-        "xmeas_16_ALTO",
+        "xmeas_23_BAIXO",
         "xmeas_1_ALTO"
       ]
     ],
     [
-      296,
-      [
-        "xmeas_20_BAIXO",
-        "xmeas_31_ALTO"
-      ]
-    ],
-    [
-      290,
-      [
-        "xmeas_16_ALTO",
-        "xmeas_20_BAIXO"
-      ]
-    ],
-    [
-      275,
-      [
-        "xmeas_20_BAIXO",
-        "xmv_5_BAIXO"
-      ]
-    ],
-    [
-      271,
-      [
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      266,
+      281,
       [
         "xmeas_23_BAIXO",
         "xmeas_25_ALTO"
       ]
     ],
     [
-      263,
+      275,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_23_BAIXO",
+        "xmeas_25_ALTO"
+      ]
+    ],
+    [
+      274,
+      [
+        "xmeas_20_BAIXO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      273,
+      [
+        "xmeas_20_BAIXO",
+        "xmeas_23_BAIXO",
+        "xmeas_25_ALTO"
+      ]
+    ],
+    [
+      273,
+      [
+        "xmeas_20_BAIXO",
+        "xmeas_23_BAIXO",
+        "xmeas_1_ALTO"
+      ]
+    ],
+    [
+      273,
       [
         "xmeas_16_ALTO",
         "xmeas_20_BAIXO",
@@ -145,125 +176,213 @@
       ]
     ],
     [
-      261,
+      259,
       [
+        "xmeas_16_ALTO",
         "xmeas_23_BAIXO",
         "xmeas_1_ALTO"
       ]
     ],
     [
-      257,
+      255,
       [
         "xmeas_20_BAIXO",
-        "xmeas_23_BAIXO",
-        "xmeas_25_ALTO"
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
       ]
     ],
     [
-      254,
+      250,
       [
-        "xmeas_20_BAIXO",
-        "xmeas_23_BAIXO",
-        "xmeas_1_ALTO"
+        "xmeas_29_BAIXO",
+        "xmeas_31_ALTO"
       ]
     ]
   ],
   "2": [
     [
-      479,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      478,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      476,
+      490,
       [
         "xmv_6_ALTO",
         "xmeas_16_ALTO"
       ]
     ],
     [
-      473,
+      490,
       [
-        "xmeas_30_ALTO",
-        "xmv_6_ALTO"
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO"
       ]
     ],
     [
-      472,
+      490,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_16_ALTO"
+      ]
+    ],
+    [
+      483,
       [
         "xmeas_24_ALTO",
         "xmeas_16_ALTO"
       ]
     ],
     [
-      455,
+      460,
+      [
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO"
+      ]
+    ],
+    [
+      459,
       [
         "xmeas_10_ALTO",
         "xmv_6_ALTO"
       ]
     ],
     [
+      452,
+      [
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO"
+      ]
+    ],
+    [
       450,
       [
-        "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      436,
-      [
         "xmeas_10_ALTO",
         "xmv_6_ALTO",
         "xmeas_16_ALTO"
       ]
     ],
     [
-      409,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      408,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      408,
+      428,
       [
         "xmv_6_ALTO",
         "xmeas_7_ALTO"
       ]
     ],
     [
-      405,
+      428,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      428,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      427,
+      [
+        "xmeas_24_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      407,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      406,
+      [
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      406,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      406,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      400,
+      [
+        "xmeas_24_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      396,
+      [
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      393,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      384,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_24_ALTO"
+      ]
+    ],
+    [
+      376,
+      [
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      374,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      370,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_24_ALTO",
+        "xmeas_16_ALTO"
+      ]
+    ],
+    [
+      367,
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO"
       ]
     ],
     [
-      405,
-      [
-        "xmeas_24_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      388,
+      360,
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO",
@@ -271,62 +390,42 @@
       ]
     ],
     [
-      386,
+      351,
       [
         "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_7_ALTO"
+        "xmeas_24_ALTO"
       ]
     ],
     [
-      382,
+      349,
       [
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
+        "xmv_6_ALTO",
+        "xmeas_34_BAIXO"
       ]
     ],
     [
-      381,
+      349,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      349,
       [
         "xmeas_30_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
+        "xmeas_34_BAIXO"
       ]
     ],
     [
-      381,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      379,
-      [
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      375,
-      [
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      375,
+      349,
       [
         "xmeas_24_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
+        "xmeas_34_BAIXO"
       ]
     ],
     [
-      366,
+      341,
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO",
@@ -334,135 +433,263 @@
       ]
     ],
     [
-      358,
+      338,
       [
         "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      353,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      349,
-      [
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      341,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_24_ALTO"
-      ]
-    ],
-    [
-      330,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_10_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      318,
-      [
-        "xmeas_10_ALTO",
         "xmeas_24_ALTO",
         "xmeas_16_ALTO"
       ]
     ],
     [
-      313,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_24_ALTO"
-      ]
-    ],
-    [
-      308,
+      335,
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO"
+      ]
+    ],
+    [
+      327,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_24_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      322,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      319,
+      [
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      316,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_10_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      312,
+      [
+        "xmv_6_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      312,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      312,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      311,
+      [
+        "xmv_6_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      311,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      311,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      311,
+      [
+        "xmeas_24_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      310,
+      [
+        "xmeas_24_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      304,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      303,
+      [
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      303,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_24_ALTO",
         "xmeas_16_ALTO",
         "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      303,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      303,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
       ]
     ],
     [
       302,
       [
         "xmeas_30_ALTO",
+        "xmeas_24_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      300,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      298,
+      [
+        "xmeas_24_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      298,
+      [
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      297,
+      [
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      297,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      297,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      294,
+      [
+        "xmeas_30_ALTO",
         "xmeas_10_ALTO",
         "xmv_6_ALTO",
         "xmeas_7_ALTO"
       ]
     ],
     [
-      293,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_34_BAIXO"
-      ]
-    ],
-    [
-      293,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_34_BAIXO"
-      ]
-    ],
-    [
-      293,
-      [
-        "xmv_6_ALTO",
-        "xmeas_34_BAIXO"
-      ]
-    ],
-    [
-      293,
-      [
-        "xmeas_24_ALTO",
-        "xmeas_34_BAIXO"
-      ]
-    ],
-    [
       292,
       [
-        "xmeas_30_ALTO",
         "xmeas_24_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      282,
-      [
-        "xmeas_30_ALTO",
+        "xmeas_16_ALTO",
         "xmeas_7_ALTO",
         "xmeas_13_ALTO"
       ]
     ],
     [
-      282,
+      290,
       [
-        "xmeas_10_ALTO",
+        "xmeas_30_ALTO",
+        "xmv_6_ALTO",
         "xmeas_13_ALTO"
       ]
     ],
     [
-      282,
+      289,
       [
+        "xmeas_30_ALTO",
         "xmv_6_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      285,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      284,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_7_ALTO",
         "xmeas_13_ALTO"
       ]
     ],
@@ -479,31 +706,36 @@
     [
       281,
       [
-        "xmeas_10_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      281,
-      [
+        "xmeas_30_ALTO",
         "xmv_6_ALTO",
-        "xmeas_7_ALTO",
+        "xmeas_16_ALTO",
         "xmeas_13_ALTO"
       ]
     ],
     [
-      278,
+      280,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_24_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO"
+      ]
+    ],
+    [
+      277,
+      [
+        "xmeas_10_ALTO",
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_13_ALTO"
+      ]
+    ],
+    [
+      275,
       [
         "xmeas_30_ALTO",
         "xmv_6_ALTO",
-        "xmeas_34_BAIXO"
-      ]
-    ],
-    [
-      278,
-      [
-        "xmeas_24_ALTO",
+        "xmeas_16_ALTO",
         "xmeas_7_ALTO",
         "xmeas_13_ALTO"
       ]
@@ -512,12 +744,21 @@
       272,
       [
         "xmeas_10_ALTO",
-        "xmeas_24_ALTO",
-        "xmeas_7_ALTO"
+        "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_7_ALTO",
+        "xmeas_13_ALTO"
       ]
     ],
     [
-      271,
+      268,
+      [
+        "xmv_6_ALTO",
+        "xmeas_24_ALTO"
+      ]
+    ],
+    [
+      266,
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO",
@@ -525,137 +766,67 @@
       ]
     ],
     [
-      271,
-      [
-        "xmeas_24_ALTO",
-        "xmv_6_ALTO"
-      ]
-    ],
-    [
-      269,
-      [
-        "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      269,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      269,
+      265,
       [
         "xmeas_10_ALTO",
-        "xmv_6_ALTO",
+        "xmeas_24_ALTO",
         "xmeas_34_BAIXO"
-      ]
-    ],
-    [
-      268,
-      [
-        "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      268,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      267,
-      [
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      264,
-      [
-        "xmeas_30_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      264,
-      [
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      264,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      264,
-      [
-        "xmeas_24_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      263,
-      [
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      263,
-      [
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      259,
-      [
-        "xmeas_24_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
       ]
     ],
     [
       258,
       [
-        "xmeas_24_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      257,
+      [
         "xmv_6_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      257,
+      [
+        "xmeas_10_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      257,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_16_ALTO",
+        "xmeas_34_BAIXO"
+      ]
+    ],
+    [
+      257,
+      [
+        "xmeas_30_ALTO",
+        "xmeas_10_ALTO",
+        "xmeas_24_ALTO",
         "xmeas_16_ALTO"
       ]
     ],
     [
       255,
       [
-        "xmeas_30_ALTO",
         "xmv_6_ALTO",
+        "xmeas_24_ALTO",
+        "xmeas_16_ALTO"
+      ]
+    ],
+    [
+      254,
+      [
+        "xmeas_24_ALTO",
         "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
+        "xmeas_34_BAIXO"
       ]
     ],
     [
@@ -663,36 +834,7 @@
       [
         "xmeas_30_ALTO",
         "xmeas_10_ALTO",
-        "xmeas_24_ALTO",
-        "xmeas_16_ALTO"
-      ]
-    ],
-    [
-      251,
-      [
-        "xmeas_30_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO",
-        "xmeas_13_ALTO"
-      ]
-    ],
-    [
-      251,
-      [
-        "xmeas_10_ALTO",
-        "xmeas_24_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_7_ALTO"
-      ]
-    ],
-    [
-      250,
-      [
-        "xmeas_10_ALTO",
-        "xmv_6_ALTO",
-        "xmeas_16_ALTO",
-        "xmeas_13_ALTO"
+        "xmeas_34_BAIXO"
       ]
     ]
   ],
@@ -708,35 +850,79 @@
   ],
   "5": [
     [
-      498,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_4_BAIXO"
-      ]
-    ],
-    [
-      498,
-      [
-        "xmeas_11_ALTO",
-        "xmeas_4_BAIXO"
-      ]
-    ],
-    [
-      489,
+      499,
       [
         "xmeas_22_ALTO",
         "xmeas_7_BAIXO"
       ]
     ],
     [
-      489,
+      499,
       [
         "xmeas_11_ALTO",
         "xmeas_7_BAIXO"
       ]
     ],
     [
-      485,
+      496,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO"
+      ]
+    ],
+    [
+      496,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO"
+      ]
+    ],
+    [
+      493,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      493,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      492,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      492,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      486,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      486,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      484,
       [
         "xmeas_22_ALTO",
         "xmeas_4_BAIXO",
@@ -744,7 +930,7 @@
       ]
     ],
     [
-      485,
+      484,
       [
         "xmeas_11_ALTO",
         "xmeas_4_BAIXO",
@@ -752,14 +938,72 @@
       ]
     ],
     [
-      474,
+      479,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      479,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      471,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      471,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      468,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      468,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      456,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO"
       ]
     ],
     [
-      472,
+      455,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO"
+      ]
+    ],
+    [
+      452,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
@@ -767,79 +1011,27 @@
       ]
     ],
     [
-      464,
+      449,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
-        "xmeas_7_BAIXO"
-      ]
-    ],
-    [
-      460,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_11_ALTO",
-        "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO"
+        "xmeas_13_BAIXO"
       ]
     ],
     [
       449,
       [
         "xmeas_22_ALTO",
-        "xmeas_16_BAIXO"
-      ]
-    ],
-    [
-      449,
-      [
         "xmeas_11_ALTO",
         "xmeas_16_BAIXO"
-      ]
-    ],
-    [
-      444,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      444,
-      [
-        "xmeas_11_ALTO",
-        "xmeas_13_BAIXO"
       ]
     ],
     [
       442,
       [
         "xmeas_22_ALTO",
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO"
-      ]
-    ],
-    [
-      442,
-      [
         "xmeas_11_ALTO",
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO"
-      ]
-    ],
-    [
-      441,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_4_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      441,
-      [
-        "xmeas_11_ALTO",
-        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
         "xmeas_13_BAIXO"
       ]
     ],
@@ -847,54 +1039,32 @@
       440,
       [
         "xmeas_22_ALTO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      440,
-      [
         "xmeas_11_ALTO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO"
       ]
     ],
     [
-      436,
+      435,
       [
         "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      427,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
         "xmeas_4_BAIXO",
         "xmeas_7_BAIXO",
         "xmeas_13_BAIXO"
       ]
     ],
     [
-      436,
-      [
-        "xmeas_11_ALTO",
-        "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      424,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_11_ALTO",
-        "xmeas_16_BAIXO"
-      ]
-    ],
-    [
-      419,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_11_ALTO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      417,
+      425,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
@@ -903,53 +1073,310 @@
       ]
     ],
     [
-      416,
+      380,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      380,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      373,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      373,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      347,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      347,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      341,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      341,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      338,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      338,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      338,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      337,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      337,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      334,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      334,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      334,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      334,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      331,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
         "xmeas_4_BAIXO",
-        "xmeas_13_BAIXO"
+        "xmeas_20_BAIXO"
       ]
     ],
     [
-      415,
+      329,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      329,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      320,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      320,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      310,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
         "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
+        "xmeas_20_BAIXO"
       ]
     ],
     [
-      411,
+      306,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      302,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      301,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
         "xmeas_4_BAIXO",
         "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
+        "xmeas_20_BAIXO"
       ]
     ],
     [
-      267,
-      [
-        "xmeas_22_ALTO",
-        "xmeas_8_ALTO"
-      ]
-    ],
-    [
-      267,
-      [
-        "xmeas_11_ALTO",
-        "xmeas_8_ALTO"
-      ]
-    ],
-    [
-      253,
+      299,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO",
-        "xmeas_8_ALTO"
+        "xmeas_4_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      299,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      294,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      294,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      285,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_20_BAIXO"
+      ]
+    ],
+    [
+      284,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      284,
+      [
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      269,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
+      ]
+    ],
+    [
+      259,
+      [
+        "xmeas_22_ALTO",
+        "xmeas_11_ALTO",
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_16_BAIXO"
       ]
     ]
   ],
@@ -963,11 +1390,36 @@
       ]
     ],
     [
-      496,
+      497,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
         "xmv_5_BAIXO"
+      ]
+    ],
+    [
+      496,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmeas_20_BAIXO",
+        "xmv_5_BAIXO"
+      ]
+    ],
+    [
+      496,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmeas_23_BAIXO"
+      ]
+    ],
+    [
+      495,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmeas_29_BAIXO"
       ]
     ],
     [
@@ -976,28 +1428,58 @@
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
         "xmeas_20_BAIXO",
-        "xmv_5_BAIXO"
-      ]
-    ],
-    [
-      485,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
         "xmeas_29_BAIXO"
       ]
     ],
     [
-      484,
+      494,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
         "xmeas_20_BAIXO",
+        "xmeas_23_BAIXO"
+      ]
+    ],
+    [
+      434,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmv_5_BAIXO",
+        "xmeas_23_BAIXO"
+      ]
+    ],
+    [
+      433,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmeas_20_BAIXO",
+        "xmv_5_BAIXO",
+        "xmeas_23_BAIXO"
+      ]
+    ],
+    [
+      420,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmv_5_BAIXO",
         "xmeas_29_BAIXO"
       ]
     ],
     [
-      481,
+      419,
+      [
+        "xmeas_1_BAIXO",
+        "xmv_3_ALTO",
+        "xmeas_20_BAIXO",
+        "xmv_5_BAIXO",
+        "xmeas_29_BAIXO"
+      ]
+    ],
+    [
+      409,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
@@ -1005,80 +1487,7 @@
       ]
     ],
     [
-      480,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_23_BAIXO"
-      ]
-    ],
-    [
-      479,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_20_BAIXO",
-        "xmeas_23_BAIXO"
-      ]
-    ],
-    [
-      439,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmv_5_BAIXO",
-        "xmeas_23_BAIXO"
-      ]
-    ],
-    [
-      437,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_20_BAIXO",
-        "xmv_5_BAIXO",
-        "xmeas_23_BAIXO"
-      ]
-    ],
-    [
-      426,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmv_5_BAIXO",
-        "xmeas_29_BAIXO"
-      ]
-    ],
-    [
-      424,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_20_BAIXO",
-        "xmv_5_BAIXO",
-        "xmeas_29_BAIXO"
-      ]
-    ],
-    [
-      384,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_21_ALTO",
-        "xmeas_23_BAIXO"
-      ]
-    ],
-    [
-      373,
-      [
-        "xmeas_1_BAIXO",
-        "xmv_3_ALTO",
-        "xmeas_21_ALTO",
-        "xmeas_29_BAIXO"
-      ]
-    ],
-    [
-      360,
+      358,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
@@ -1087,12 +1496,12 @@
       ]
     ],
     [
-      269,
+      285,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
-        "xmeas_23_BAIXO",
-        "xmeas_29_BAIXO"
+        "xmeas_21_ALTO",
+        "xmeas_23_BAIXO"
       ]
     ],
     [
@@ -1100,8 +1509,7 @@
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
-        "xmeas_20_BAIXO",
-        "xmeas_23_BAIXO",
+        "xmeas_21_ALTO",
         "xmeas_29_BAIXO"
       ]
     ],
@@ -1111,18 +1519,17 @@
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
         "xmeas_20_BAIXO",
-        "xmeas_21_ALTO",
-        "xmeas_23_BAIXO"
+        "xmv_5_BAIXO",
+        "xmeas_21_ALTO"
       ]
     ],
     [
-      255,
+      250,
       [
         "xmeas_1_BAIXO",
         "xmv_3_ALTO",
-        "xmeas_20_BAIXO",
-        "xmeas_21_ALTO",
-        "xmeas_29_BAIXO"
+        "xmeas_29_BAIXO",
+        "xmeas_23_BAIXO"
       ]
     ]
   ],
@@ -1135,10 +1542,18 @@
       ]
     ],
     [
-      499,
+      500,
       [
         "xmeas_4_BAIXO",
         "xmeas_7_BAIXO"
+      ]
+    ],
+    [
+      498,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
       ]
     ],
     [
@@ -1149,22 +1564,14 @@
       ]
     ],
     [
-      495,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      481,
+      496,
       [
         "xmeas_4_BAIXO",
         "xmeas_21_ALTO"
       ]
     ],
     [
-      475,
+      492,
       [
         "xmeas_4_BAIXO",
         "xmeas_16_BAIXO",
@@ -1172,15 +1579,24 @@
       ]
     ],
     [
-      471,
+      469,
       [
         "xmeas_4_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_13_BAIXO"
+        "xmeas_7_BAIXO",
+        "xmeas_21_ALTO"
       ]
     ],
     [
-      467,
+      462,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      444,
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
@@ -1188,7 +1604,15 @@
       ]
     ],
     [
-      463,
+      444,
+      [
+        "xmeas_4_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      442,
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
@@ -1200,44 +1624,11 @@
       438,
       [
         "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmv_4_ALTO"
-      ]
-    ],
-    [
-      434,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      429,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_7_BAIXO"
-      ]
-    ],
-    [
-      425,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      420,
-      [
-        "xmeas_4_BAIXO",
         "xmeas_22_BAIXO"
       ]
     ],
     [
-      418,
+      437,
       [
         "xmeas_4_BAIXO",
         "xmeas_16_BAIXO",
@@ -1245,19 +1636,45 @@
       ]
     ],
     [
-      413,
+      430,
       [
         "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
         "xmv_4_ALTO",
-        "xmeas_13_BAIXO"
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      428,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_22_BAIXO"
+      ]
+    ],
+    [
+      424,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_22_BAIXO"
+      ]
+    ],
+    [
+      415,
+      [
+        "xmeas_4_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_21_ALTO"
       ]
     ],
     [
       410,
       [
         "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_13_BAIXO",
         "xmeas_21_ALTO"
       ]
     ],
@@ -1265,53 +1682,10 @@
       409,
       [
         "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
         "xmv_4_ALTO",
-        "xmeas_7_BAIXO"
-      ]
-    ],
-    [
-      409,
-      [
-        "xmeas_4_BAIXO",
         "xmeas_7_BAIXO",
         "xmeas_13_BAIXO",
         "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      405,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO"
-      ]
-    ],
-    [
-      402,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_22_BAIXO"
-      ]
-    ],
-    [
-      399,
-      [
-        "xmeas_4_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      399,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO",
-        "xmeas_22_BAIXO"
       ]
     ],
     [
@@ -1319,39 +1693,11 @@
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
-        "xmeas_13_BAIXO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      384,
-      [
-        "xmeas_4_BAIXO",
-        "xmv_4_ALTO",
         "xmeas_22_BAIXO"
       ]
     ],
     [
-      382,
-      [
-        "xmeas_4_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      377,
-      [
-        "xmeas_4_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_13_BAIXO",
-        "xmeas_22_BAIXO"
-      ]
-    ],
-    [
-      374,
+      375,
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
@@ -1364,70 +1710,22 @@
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
-        "xmeas_7_BAIXO",
         "xmeas_13_BAIXO",
         "xmeas_22_BAIXO"
       ]
     ],
     [
-      355,
+      372,
       [
         "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_13_BAIXO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      350,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
         "xmv_4_ALTO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      349,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_7_BAIXO",
-        "xmeas_13_BAIXO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      348,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmeas_13_BAIXO",
-        "xmeas_22_BAIXO"
-      ]
-    ],
-    [
-      344,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
         "xmeas_7_BAIXO",
         "xmeas_13_BAIXO",
         "xmeas_22_BAIXO"
       ]
     ],
     [
-      340,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_13_BAIXO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      340,
+      342,
       [
         "xmeas_4_BAIXO",
         "xmeas_21_ALTO",
@@ -1435,16 +1733,7 @@
       ]
     ],
     [
-      335,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_22_BAIXO"
-      ]
-    ],
-    [
-      335,
+      338,
       [
         "xmeas_4_BAIXO",
         "xmeas_16_BAIXO",
@@ -1453,17 +1742,7 @@
       ]
     ],
     [
-      331,
-      [
-        "xmeas_4_BAIXO",
-        "xmeas_16_BAIXO",
-        "xmv_4_ALTO",
-        "xmeas_13_BAIXO",
-        "xmeas_22_BAIXO"
-      ]
-    ],
-    [
-      288,
+      319,
       [
         "xmeas_4_BAIXO",
         "xmeas_7_BAIXO",
@@ -1472,11 +1751,54 @@
       ]
     ],
     [
-      287,
+      318,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      317,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmv_4_ALTO"
+      ]
+    ],
+    [
+      313,
       [
         "xmeas_4_BAIXO",
         "xmeas_7_BAIXO",
         "xmeas_13_BAIXO",
+        "xmeas_21_ALTO",
+        "xmeas_22_BAIXO"
+      ]
+    ],
+    [
+      304,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      286,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      282,
+      [
+        "xmeas_4_BAIXO",
+        "xmv_4_ALTO",
         "xmeas_21_ALTO",
         "xmeas_22_BAIXO"
       ]
@@ -1485,13 +1807,24 @@
       277,
       [
         "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      275,
+      [
+        "xmeas_4_BAIXO",
         "xmv_4_ALTO",
+        "xmeas_7_BAIXO",
         "xmeas_21_ALTO",
         "xmeas_22_BAIXO"
       ]
     ],
     [
-      273,
+      271,
       [
         "xmeas_4_BAIXO",
         "xmv_4_ALTO",
@@ -1504,16 +1837,36 @@
       267,
       [
         "xmeas_4_BAIXO",
-        "xmeas_6_BAIXO"
+        "xmeas_16_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_13_BAIXO"
       ]
     ],
     [
-      252,
+      265,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_7_BAIXO",
+        "xmeas_13_BAIXO"
+      ]
+    ],
+    [
+      255,
+      [
+        "xmeas_4_BAIXO",
+        "xmeas_16_BAIXO",
+        "xmv_4_ALTO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      253,
       [
         "xmeas_4_BAIXO",
         "xmeas_16_BAIXO",
         "xmeas_13_BAIXO",
-        "xmeas_21_ALTO",
         "xmeas_22_BAIXO"
       ]
     ]
@@ -1523,35 +1876,35 @@
   "10": [],
   "11": [
     [
-      350,
-      [
-        "xmeas_9_BAIXO",
-        "xmv_10_BAIXO"
-      ]
-    ],
-    [
-      344,
-      [
-        "xmeas_9_ALTO",
-        "xmv_10_ALTO"
-      ]
-    ],
-    [
-      322,
+      351,
       [
         "xmv_10_ALTO",
         "xmeas_9_BAIXO"
       ]
     ],
     [
-      311,
+      331,
+      [
+        "xmeas_9_ALTO",
+        "xmv_10_ALTO"
+      ]
+    ],
+    [
+      328,
+      [
+        "xmeas_9_BAIXO",
+        "xmv_10_BAIXO"
+      ]
+    ],
+    [
+      327,
       [
         "xmv_10_BAIXO",
         "xmeas_9_ALTO"
       ]
     ],
     [
-      258,
+      266,
       [
         "xmeas_9_ALTO",
         "xmeas_9_BAIXO"
@@ -1560,81 +1913,81 @@
   ],
   "12": [
     [
-      272,
-      [
-        "xmeas_22_BAIXO",
-        "xmeas_11_BAIXO"
-      ]
-    ],
-    [
-      268,
+      304,
       [
         "xmeas_22_ALTO",
         "xmeas_11_ALTO"
+      ]
+    ],
+    [
+      282,
+      [
+        "xmeas_22_BAIXO",
+        "xmeas_11_BAIXO"
       ]
     ]
   ],
   "13": [],
   "14": [
     [
-      481,
+      475,
       [
         "xmeas_9_BAIXO",
         "xmv_10_BAIXO"
       ]
     ],
     [
-      479,
+      470,
       [
         "xmeas_9_ALTO",
         "xmv_10_ALTO"
       ]
     ],
     [
-      393,
+      390,
       [
         "xmeas_9_BAIXO",
         "xmeas_21_ALTO"
       ]
     ],
     [
-      375,
+      372,
       [
         "xmeas_9_ALTO",
         "xmeas_21_BAIXO"
       ]
     ],
     [
-      317,
+      321,
       [
         "xmv_10_BAIXO",
         "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      308,
+      [
+        "xmeas_9_BAIXO",
+        "xmeas_21_BAIXO"
       ]
     ],
     [
       304,
       [
+        "xmeas_9_ALTO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      303,
+      [
         "xmeas_9_BAIXO",
         "xmv_10_BAIXO",
         "xmeas_21_ALTO"
       ]
     ],
     [
-      302,
-      [
-        "xmeas_9_BAIXO",
-        "xmeas_21_BAIXO"
-      ]
-    ],
-    [
-      296,
-      [
-        "xmeas_9_ALTO",
-        "xmeas_21_ALTO"
-      ]
-    ],
-    [
-      287,
+      300,
       [
         "xmv_10_ALTO",
         "xmeas_21_BAIXO"
@@ -1642,34 +1995,6 @@
     ],
     [
       275,
-      [
-        "xmeas_21_ALTO",
-        "xmv_10_ALTO"
-      ]
-    ],
-    [
-      271,
-      [
-        "xmeas_9_BAIXO",
-        "xmeas_9_ALTO"
-      ]
-    ],
-    [
-      270,
-      [
-        "xmeas_21_BAIXO",
-        "xmv_10_BAIXO"
-      ]
-    ],
-    [
-      269,
-      [
-        "xmeas_9_BAIXO",
-        "xmv_10_ALTO"
-      ]
-    ],
-    [
-      268,
       [
         "xmeas_9_ALTO",
         "xmv_10_ALTO",
@@ -1684,41 +2009,45 @@
       ]
     ],
     [
-      264,
-      [
-        "xmv_10_BAIXO",
-        "xmv_10_ALTO"
-      ]
-    ],
-    [
-      253,
+      262,
       [
         "xmeas_9_BAIXO",
-        "xmeas_9_ALTO",
-        "xmv_10_ALTO"
-      ]
-    ],
-    [
-      252,
-      [
-        "xmeas_21_ALTO",
-        "xmeas_21_BAIXO"
-      ]
-    ],
-    [
-      252,
-      [
-        "xmeas_9_BAIXO",
-        "xmv_10_BAIXO",
         "xmeas_9_ALTO"
       ]
     ],
     [
-      251,
+      260,
       [
-        "xmeas_9_BAIXO",
+        "xmv_10_ALTO",
+        "xmeas_21_ALTO"
+      ]
+    ],
+    [
+      259,
+      [
         "xmv_10_BAIXO",
         "xmv_10_ALTO"
+      ]
+    ],
+    [
+      259,
+      [
+        "xmv_10_BAIXO",
+        "xmeas_21_BAIXO"
+      ]
+    ],
+    [
+      258,
+      [
+        "xmeas_9_BAIXO",
+        "xmv_10_ALTO"
+      ]
+    ],
+    [
+      256,
+      [
+        "xmeas_21_ALTO",
+        "xmeas_21_BAIXO"
       ]
     ]
   ],
@@ -1726,14 +2055,14 @@
   "16": [],
   "17": [
     [
-      375,
+      366,
       [
         "xmeas_21_BAIXO",
         "xmv_10_ALTO"
       ]
     ],
     [
-      336,
+      307,
       [
         "xmeas_21_BAIXO",
         "xmeas_9_ALTO"
@@ -1744,17 +2073,10 @@
   "19": [],
   "20": [
     [
-      291,
+      277,
       [
         "xmv_5_BAIXO",
         "xmeas_20_BAIXO"
-      ]
-    ],
-    [
-      271,
-      [
-        "xmv_5_BAIXO",
-        "xmeas_13_BAIXO"
       ]
     ]
   ]
